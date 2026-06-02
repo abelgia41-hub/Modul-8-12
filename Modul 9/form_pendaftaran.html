@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Form Pendaftaran</title>
+</head>
+<body>
+    <h2>Form Pendaftaran Mahasiswa Baru Politeknik Negeri Madiun</h2>
+    <form method="POST" action="proses_pendaftaran.php">
+        Nim: <input type="text" name="nim"><br><br>
+        Nama Lengkap: <input type="text" name="nama"><br><br>
+        E-mail: <input type="email" name="email"><br><br>
+        Tempat, Tanggal Lahir: 
+        <input type="text" name="tempat" placeholder="Tempat"> 
+        <input type="date" name="tanggal"><br><br>
+        Alamat: <textarea name="alamat"></textarea><br><br>
+        Gender: 
+        <input type="radio" name="gender" value="Laki-Laki"> Laki-Laki 
+        <input type="radio" name="gender" value="Perempuan"> Perempuan<br><br>
+        <input type="submit" value="Kirim">
+    </form>
+</body>
+</html>
